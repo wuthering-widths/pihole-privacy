@@ -30,8 +30,6 @@ fls-eu.amazon.com
 fls-fe.amazon.com
 mas-ext.amazon.com
 msh.amazon.com
-ktpx.amazon.com
-fxpedge.amazon.com
 
 # --- Amazon Ad Delivery, Sponsorships & Tracking ---
 aax-us-east.amazon-adsystem.com
