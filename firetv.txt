@@ -1,0 +1,54 @@
+# Custom Pi-hole Blocklist — Fire TV Privacy, Telemetry & Ad Blocking
+# Device reference: Amazon Fire TV (AFTKMST12 / keira, Fire OS 6.7.0.8)
+# Created: 2026-12-24
+#
+# How to use in Pi-hole:
+#   - Option A (Adlist / Gravity): Host this file locally or via a raw URL, add it
+#     under Pi-hole -> Adlists, then run:  pihole -g
+#   - Option B (Direct Domain Import): Copy the bare domains into
+#     Pi-hole -> Domains -> Denylist (exact/regex), or use `pihole -b <domain>`.
+#
+# Safe design: Blocks Amazon telemetry, metrics, and ad-delivery endpoints
+# WITHOUT blocking Prime Video, Netflix, Hulu, Disney+, YouTube, YouTube TV,
+# Appstore downloads, or DRM/auth.
+
+# --- Verified in Fire TV settings_secure.txt (ceviche_config_sync_values) ---
+unagi-na.amazon.com
+unagi-eu.amazon.com
+unagi-fe.amazon.com
+unagi-zaz.amazon.com
+
+# --- Amazon Device Metrics & Crash/Usage Telemetry ---
+device-metrics-us.amazon.com
+device-metrics-us-2.amazon.com
+device-metrics-eu.amazon.com
+device-metrics-eu-2.amazon.com
+device-metrics-jp.amazon.com
+dp-discovery-na-ext.amazon.com
+fls-na.amazon.com
+fls-eu.amazon.com
+fls-fe.amazon.com
+mas-ext.amazon.com
+msh.amazon.com
+ktpx.amazon.com
+fxpedge.amazon.com
+
+# --- Amazon Ad Delivery, Sponsorships & Tracking ---
+aax-us-east.amazon-adsystem.com
+aax-us-west.amazon-adsystem.com
+aax-eu.amazon-adsystem.com
+aax-fe.amazon-adsystem.com
+c.amazon-adsystem.com
+s.amazon-adsystem.com
+mads.amazon-adsystem.com
+mads-eu.amazon-adsystem.com
+mads-fe.amazon-adsystem.com
+aan.amazon.com
+ad-assets.futurecdn.net
+assoc-amazon.com
+assoc-amazon.co.uk
+
+# --- Fire TV Home Screen Ads / Promo Carousels ---
+# (Comment out if you ever want stock launcher editorial thumbnails back)
+m.media-amazon.com
+images-na.ssl-images-amazon.com
