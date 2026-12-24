@@ -47,6 +47,6 @@ assoc-amazon.com
 assoc-amazon.co.uk
 
 # --- Fire TV Home Screen Ads / Promo Carousels ---
-# (Comment out if you ever want stock launcher editorial thumbnails back)
-m.media-amazon.com
-images-na.ssl-images-amazon.com
+# (Uncomment to block promo images, though this also hides app/card thumbnails)
+# m.media-amazon.com
+# images-na.ssl-images-amazon.com
