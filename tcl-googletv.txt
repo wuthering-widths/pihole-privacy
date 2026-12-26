@@ -1,0 +1,50 @@
+# Custom Pi-hole Blocklist — TCL Google TV Privacy, Telemetry & Ad Blocking
+# Device reference: TCL Smart TV Pro (G08_4K_US / G08, Android TV 14)
+# Created: 2026-12-25
+#
+# How to use in Pi-hole:
+#   - Option A (Adlist / Gravity): Host this file locally or via a raw URL, add it
+#     under Pi-hole -> Adlists, then run:  pihole -g
+#   - Option B (Direct Domain Import): Copy the bare domains into
+#     Pi-hole -> Domains -> Denylist (exact), or use `pihole -b <domain>`.
+#
+# Safe design: Blocks TCL telemetry, ACR, logging, and Google TV ad/crash
+# telemetry WITHOUT blocking TCL OTA firmware updates, Android/Google TV OS
+# updates, Google Play Store updates, AirPlay, Chromecast, or Ambient Mode.
+#
+# Do NOT block (keep whitelisted if another adlist catches them):
+#   tclota.tcl.com
+#   tvupgrade.tcl.com
+#   ota.googlezip.net
+#   android.googleapis.com
+#   dl.google.com
+#   play.googleapis.com
+#   clientservices.googleapis.com
+#   connectivitycheck.gstatic.com
+#   time.android.com
+
+# --- TCL Cloud Telemetry, Logging & Analytics ---
+tracking.tclclouds.com
+log.tclclouds.com
+logupload.tclclouds.com
+analytics.tclclouds.com
+us-east-api.tclclouds.com
+tvapi.tclclouds.com
+auth.tclclouds.com
+
+# --- TCL ACR (Automatic Content Recognition) & Device Tracking ---
+acr.tcl.com
+tracking.cdn.tcl.com
+dsm.tcl.com
+dcs.tcl.com
+global-oss.tcl.com
+
+# --- Google / Android TV Telemetry, Crash Reporting & Ad Delivery ---
+firebaselogging-pa.googleapis.com
+firebaselogging.googleapis.com
+crashlyticsreports-pa.googleapis.com
+app-measurement.com
+adservice.google.com
+googleads.g.doubleclick.net
+pagead2.googlesyndication.com
+www.googleadservices.com
